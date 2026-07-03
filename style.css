@@ -104,4 +104,5 @@ h2{
 .linethrough{
     text-decoration: line-through;
     opacity: .6;
+    color: red;
 }
